@@ -1,0 +1,6 @@
+[modbus]
+host = "192.168.0.114"
+port = 504
+timeout = 3.0
+poll_interval_ms = 250
+dispatch_interval_ms = 120

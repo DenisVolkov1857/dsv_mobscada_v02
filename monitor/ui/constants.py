@@ -1,3 +1,5 @@
+"""Константы пользовательского интерфейса."""
+
 # CONSTANTS
 
 # COLOR CODES
@@ -27,3 +29,4 @@ FR_EU = "т/ч"
 # BUTTON
 START_TXT = "Старт"
 STOP_TXT = "Стоп"
+CONNECT_TXT = "Подключение..."
